@@ -1,0 +1,16 @@
+#freepass-chat-widget {
+    position: fixed;
+    bottom: 15px;
+    left: 20px;
+    z-index: 9999;
+}
+
+#freepass-chat-widget a img {
+    width: 50px;
+    margin: 10px;
+    transition: transform 0.3s ease;
+}
+
+#freepass-chat-widget a img:hover {
+    transform: scale(1.1);
+}
